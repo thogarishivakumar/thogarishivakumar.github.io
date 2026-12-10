@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thogari Shiva Kumar — AI agents, voice and multi-agent systems</title>
+<meta name="description" content="Thogari Shiva Kumar builds AI agents: a Telugu phone agent for hospital appointments on LiveKit and Gemini Live, and multi-agent systems on Google ADK with MCP and A2A.">
+<meta property="og:title" content="Thogari Shiva Kumar — AI agents, voice and multi-agent systems">
+<meta property="og:description" content="A Telugu phone agent that books hospital appointments on real calls, and multi-agent systems on Google ADK with MCP and A2A.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://thogarishivakumar.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111827'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='16' fill='%23fff' text-anchor='middle'%3ETS%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #16181d;
+    --muted: #5b6068;
+    --rule: #e3e5e8;
+    --link: #0b5cad;
+    --code-bg: #f4f5f7;
+    --code-fg: #2b2f36;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101215;
+      --fg: #e8eaed;
+      --muted: #a2a8b0;
+      --rule: #262a30;
+      --link: #7cb4f0;
+      --code-bg: #1a1d22;
+      --code-fg: #d3d7dd;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  .wrap { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+  header h1 { font-size: 1.75rem; line-height: 1.2; margin: 0 0 .35rem; letter-spacing: -0.01em; }
+  .lead { font-size: 1.15rem; margin: 0 0 1rem; max-width: 40rem; }
+  .meta {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: .82rem;
+    color: var(--muted);
+    line-height: 1.9;
+    margin: 0;
+  }
+  .meta a { color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--rule); }
+  .meta a:hover { color: var(--link); border-bottom-color: var(--link); }
+  .sep { padding: 0 .3rem; opacity: .5; }
+  h2 {
+    font-size: .8rem;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: .09em;
+    color: var(--muted);
+    font-weight: 600;
+    margin: 3rem 0 1.1rem;
+    padding-bottom: .5rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  article { margin: 0 0 2.4rem; }
+  article:last-of-type { margin-bottom: 0; }
+  h3 { font-size: 1.12rem; margin: 0 0 .3rem; line-height: 1.3; }
+  article p { margin: 0 0 .7rem; }
+  .stack {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: .8rem;
+    color: var(--muted);
+    margin: 0 0 .7rem;
+    line-height: 1.6;
+  }
+  .links { margin: 0 0 .8rem; font-size: .92rem; }
+  .limits {
+    font-size: .95rem;
+    color: var(--muted);
+    border-left: 2px solid var(--rule);
+    padding-left: .85rem;
+    margin: .9rem 0 0;
+  }
+  .limits strong { color: var(--fg); font-weight: 600; }
+  ul.build { list-style: none; padding: 0; margin: 0; }
+  ul.build li { margin: 0 0 1rem; }
+  ul.build b { font-weight: 600; }
+  .plain { font-size: .95rem; color: var(--muted); }
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid var(--rule);
+    font-size: .82rem;
+    color: var(--muted);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    line-height: 1.8;
+  }
+  @media (max-width: 30rem) {
+    .wrap { padding: 1.75rem 1rem 3rem; }
+    header h1 { font-size: 1.5rem; }
+    .lead { font-size: 1.05rem; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Thogari Shiva Kumar</h1>
+  <p class="lead">I build AI agents: a phone agent that answers hospital calls in Telugu, and multi-agent systems where the agents reach tools and each other over MCP and A2A.</p>
+  <p class="meta">
+    Dubai, UAE<span class="sep">·</span><a href="mailto:thogarishivakumar@gmail.com">thogarishivakumar@gmail.com</a><br>
+    <a href="https://www.linkedin.com/in/thogarishivakumar">LinkedIn</a><span class="sep">·</span><a href="https://github.com/thogarishivakumar">GitHub</a><span class="sep">·</span><a href="./Thogari-Shiva-Kumar-CV.pdf">CV (PDF)</a>
+  </p>
+</header>
+
+<h2>Projects</h2>
+
+<article>
+  <h3>Telugu voice agent for hospital appointments</h3>
+  <p>A phone agent that answers in Telugu, books and reschedules hospital appointments, and keeps the appointment book in a Google Sheet the front desk already opens. A caller dials the hospital number and talks normally. The agent reads the current date from a tool instead of guessing it, so "repu" (tomorrow) resolves against a real clock, checks the slot against the sheet for a duplicate or a 30-minute collision, writes the row first, and reads back the booking reference the sheet actually holds.</p>
+  <p class="stack">LiveKit Agents · Gemini Live (native audio) · Vobiz SIP trunk · Google Sheets API · Python</p>
+  <p class="links"><a href="https://github.com/thogarishivakumar/telugu-hospital-voice-agent">github.com/thogarishivakumar/telugu-hospital-voice-agent</a></p>
+  <p class="limits"><strong>What it doesn't do:</strong> slots are a 30-minute spacing rule against a flat sheet, not per-doctor calendars with capacity per hour, so the code will book 9pm if the model asks for it. Rescheduling matches on phone number plus department and moves the most recent booking. References are four random digits with no collision check. It has taken real test calls, not real patients.</p>
+</article>
+
+<article>
+  <h3>Multi-agent front desk on Google ADK</h3>
+  <p>A front desk agent that takes a patient's request and hands it to one of three specialists: scheduling, records and triage. Every clinic capability lives in one MCP server reached over stdio, and each specialist is given only its own tools, so the records agent cannot cancel an appointment and the front desk cannot book one. The orchestrator holds no clinic tools at all, only handovers, so a routing mistake is a wrong department rather than a wrong appointment cancelled.</p>
+  <p class="stack">Google ADK · MCP Python SDK · SQLite · Python</p>
+  <p class="links"><a href="https://github.com/thogarishivakumar/hospital-frontdesk-agents">github.com/thogarishivakumar/hospital-frontdesk-agents</a> <span class="plain">— 9 tests, runs in about two minutes with no API key</span></p>
+  <p class="limits"><strong>What it doesn't do:</strong> the model in the demo is a replay, a fixed plan of steps, not a live Gemini run. What that proves is the wiring: the handover goes to the right specialist, each specialist sees only its own tools, the MCP server is really doing the work, and the booking lands in the database. The live Gemini path is wired and untested. Triage is a keyword table, so it misses paraphrases and matches "chest pain" inside "no chest pain".</p>
+</article>
+
+<article>
+  <h3>Two hospitals, one protocol</h3>
+  <p>A referring clinic's agent needs a cardiology slot and does not have a list of partner hospitals. It asks each hospital's own agent over A2A, reads the answer, and keeps the slot that comes back. Each hospital serves its own agent card at the well-known path, with its own agent, database and code; only a message crosses the boundary. The hold is a conditional update, so two coordinators cannot take the same slot, and "nothing inside your window, earliest is the 16th" is a real answer rather than a dead end.</p>
+  <p class="stack">Google ADK · A2A SDK (JSON-RPC) · SQLite · Python</p>
+  <p class="links"><a href="https://github.com/thogarishivakumar/hospital-referral-a2a">github.com/thogarishivakumar/hospital-referral-a2a</a> <span class="plain">— 7 tests, no network beyond localhost</span></p>
+  <p class="limits"><strong>What it doesn't do:</strong> the model is a replay again. The agent cards, the JSON-RPC calls and the database writes are real, and one test drives a hospital with a plain A2A client and no ADK, which is what shows it is the protocol and not a Python call. Not built: authentication on the endpoints, discovery (two card URLs by hand), and holds that expire or turn into confirmed appointments.</p>
+</article>
+
+<h2>How I build</h2>
+<ul class="build">
+  <li><b>MCP when the tools should be their own process.</b> In the front desk, the clinic tools are an MCP server with a published schema, so the voice agent, an ADK web UI or any other client can use the same server, and what an agent may do is configuration rather than a code change. It costs a subprocess per specialist and an extra layer to debug.</li>
+  <li><b>A2A when the other side is not mine.</b> A referral crosses an organisational boundary, so the only thing that travels is a message and the only thing the caller needs is the card. MCP solves agent-to-tool; A2A solves agent-to-agent across a boundary you do not control, and mixing the two makes a diagram look busier than the problem.</li>
+  <li><b>Google ADK for the agent tree.</b> An orchestrator that only routes, specialists that only do their own job, and handovers that carry a small payload instead of a whole conversation.</li>
+  <li><b>LiveKit and Gemini Live for voice.</b> LiveKit Agents for the session, the tool-calling loop and the SIP room; Gemini Live as a native audio model so speech goes in and comes out of one model, with no separate speech-to-text and text-to-speech pair, which keeps the turn short. The caller's number arrives in the SIP attributes and is read back for confirmation instead of asked for.</li>
+  <li><b>Python, and the boring store the humans already use.</b> Google Sheets as the booking store in the voice agent because the front desk has to open it; SQLite in the other two so they run on a laptop with no cloud account.</li>
+</ul>
+
+<h2>Before this</h2>
+<p>BCA, 2023, P.M.R Degree College, Hyderabad (Osmania University). Two internships in security: at Extion Infotech, vulnerability assessments and network tests with Nessus, Nmap, Metasploit, Burp Suite and Wireshark, IAM review and Splunk log parsing in Python; at Zetpeak, API testing against the OWASP Top 10 and an incident response plan. Certifications: CEH v12, CCNA, Cisco Junior Cybersecurity Analyst, Google Cybersecurity Professional.</p>
+<p class="plain">I came to agents from security, which is why the projects above are careful about what an agent is allowed to reach and what it writes.</p>
+
+<h2>Contact</h2>
+<p>Email <a href="mailto:thogarishivakumar@gmail.com">thogarishivakumar@gmail.com</a>, or find me on <a href="https://www.linkedin.com/in/thogarishivakumar">LinkedIn</a>. The <a href="./Thogari-Shiva-Kumar-CV.pdf">CV is here</a> as a PDF.</p>
+
+<footer>
+  One HTML file, no trackers, no web fonts. Source: <a href="https://github.com/thogarishivakumar/thogarishivakumar.github.io">github.com/thogarishivakumar/thogarishivakumar.github.io</a>
+</footer>
+
+</div>
+</body>
+</html>
